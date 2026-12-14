@@ -1,5 +1,6 @@
 # Taller Práctico de IA Aplicada a Empresas (`business-ai-workshop-kit`)
 
+[![Tests](https://github.com/alexmontejodeluna/business-ai-workshop-kit/actions/workflows/tests.yml/badge.svg)](https://github.com/alexmontejodeluna/business-ai-workshop-kit/actions/workflows/tests.yml)
 [![Licencia: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](pyproject.toml)
 [![Ruta B Offline](https://img.shields.io/badge/Aula-Ruta%20B%20100%25%20CPU%20Offline-green.svg)](docs/guia_docente_taller_6h.md)
