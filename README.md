@@ -5,6 +5,8 @@
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](pyproject.toml)
 [![Ruta B Offline](https://img.shields.io/badge/Aula-Ruta%20B%20100%25%20CPU%20Offline-green.svg)](docs/guia_docente_taller_6h.md)
 
+**[Abrir el taller de cierre en el navegador →](https://alexmontejodeluna.github.io/business-ai-workshop-kit/)** · [Descargar HTML para usar sin conexión](https://github.com/alexmontejodeluna/business-ai-workshop-kit/raw/refs/heads/main/docs/index.html)
+
 ## [¿Firmarías este cierre? · Guía de coordinación](docs/coordinacion.md)
 
 **Alejandro Montejo de Luna** · [Mesa interactiva sin conexión](docs/index.html) · [Datos del ejercicio](data/sme_sales_q1_q4_synthetic.csv) · [Pruebas](tests/test_cierre.py)
