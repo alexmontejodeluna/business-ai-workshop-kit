@@ -1,0 +1,42 @@
+[
+  {
+    "clause_id": "POL-01.1",
+    "title": "Dietas y alojamiento en viajes nacionales",
+    "text": "En desplazamientos nacionales autorizados, el límite máximo reembolsable de manutención es de 48 EUR diarios y el de alojamiento de 115 EUR por noche con factura nominativa a nombre de la empresa."
+  },
+  {
+    "clause_id": "POL-02.1",
+    "title": "Modalidad híbrida y teletrabajo",
+    "text": "El personal con al menos 6 meses de antigüedad puede acogerse a 2 días de teletrabajo a la semana (martes o jueves fijos de equipo presencial), previa aprobación de su responsable directo."
+  },
+  {
+    "clause_id": "POL-03.1",
+    "title": "Umbrales de aprobación en compras",
+    "text": "Las compras de hasta 500 EUR requieren aprobación del responsable de área; entre 501 y 3.000 EUR requieren dos presupuestos y firma de Dirección Financiera; por encima de 3.000 EUR exigen tres ofertas y comité de compras."
+  },
+  {
+    "clause_id": "POL-04.1",
+    "title": "Condiciones estándar de cobro a clientes",
+    "text": "El plazo estándar de pago en facturas B2B es de 30 días fecha factura; los clientes con contrato marco anual aprobado pueden extender el vencimiento hasta 60 días máximo."
+  },
+  {
+    "clause_id": "POL-05.1",
+    "title": "Vacaciones y traspaso anual",
+    "text": "Cada persona dispone de 23 días laborables de vacaciones al año; se permite trasladar un máximo de 5 días al año siguiente, que deberán disfrutarse antes del 31 de marzo."
+  },
+  {
+    "clause_id": "POL-06.1",
+    "title": "Respuesta ante incidentes de seguridad y SLA",
+    "text": "Los incidentes críticos de seguridad (nivel P1) deben escalarse en menos de 15 minutos al equipo de guardia y notificarse a Dirección en un plazo máximo de 2 horas."
+  },
+  {
+    "clause_id": "POL-07.1",
+    "title": "Bonificación anual para formación técnica",
+    "text": "La empresa financia hasta 600 EUR anuales por empleado en formación técnica verificada con certificado de aprovechamiento y alineada con su puesto."
+  },
+  {
+    "clause_id": "POL-08.1",
+    "title": "Conservación de documentación contable",
+    "text": "Las facturas emitidas, recibidas y justificantes bancarios se conservarán en formato digital inalterable durante un mínimo de 6 años desde el cierre del ejercicio."
+  }
+]

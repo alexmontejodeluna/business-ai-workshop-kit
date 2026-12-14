@@ -1,0 +1,191 @@
+{
+  "dataset_notice": "100% synthetic SME scenarios, policy drafts, and invoice ledger (zero real clients/students).",
+  "lab1_privacy": {
+    "n_cases": 30,
+    "accuracy": 1.0,
+    "correct_count": 30,
+    "red_recall": 1.0,
+    "red_missed_count": 0,
+    "confusion": {
+      "VERDE": {
+        "VERDE": 10,
+        "AMBAR": 0,
+        "ROJO": 0
+      },
+      "AMBAR": {
+        "VERDE": 0,
+        "AMBAR": 10,
+        "ROJO": 0
+      },
+      "ROJO": {
+        "VERDE": 0,
+        "AMBAR": 0,
+        "ROJO": 10
+      }
+    },
+    "errors": []
+  },
+  "lab2_citation_auditor": {
+    "n_drafts": 30,
+    "n_safe": 10,
+    "n_traps": 20,
+    "auditors": {
+      "lexical_overlap_baseline": {
+        "tp_caught": 5,
+        "fn_missed": 15,
+        "fp_false_alarms": 0,
+        "tn_clean": 10,
+        "precision": 1.0,
+        "recall": 0.25,
+        "f1": 0.4,
+        "false_positive_rate": 0.0,
+        "recall_by_failure_pct": {
+          "numeric_alteration": 0.0,
+          "out_of_scope_hallucination": 100.0,
+          "polarity_inversion": 0.0,
+          "wrong_clause": 0.0
+        }
+      },
+      "clause_id_existence_only": {
+        "tp_caught": 2,
+        "fn_missed": 18,
+        "fp_false_alarms": 0,
+        "tn_clean": 10,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "false_positive_rate": 0.0,
+        "recall_by_failure_pct": {
+          "numeric_alteration": 0.0,
+          "out_of_scope_hallucination": 0.0,
+          "polarity_inversion": 0.0,
+          "wrong_clause": 40.0
+        }
+      },
+      "full_deterministic_auditor": {
+        "tp_caught": 20,
+        "fn_missed": 0,
+        "fp_false_alarms": 0,
+        "tn_clean": 10,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positive_rate": 0.0,
+        "recall_by_failure_pct": {
+          "numeric_alteration": 100.0,
+          "out_of_scope_hallucination": 100.0,
+          "polarity_inversion": 100.0,
+          "wrong_clause": 100.0
+        }
+      }
+    },
+    "sample_flags": [
+      {
+        "draft_id": "AUD-11",
+        "expected_verdict": "FLAG",
+        "failure_type": "numeric_alteration",
+        "full_auditor_verdict": "FLAG",
+        "reasons": [
+          "Cifra '58' no localizada en la cláusula POL-01.1."
+        ]
+      },
+      {
+        "draft_id": "AUD-12",
+        "expected_verdict": "FLAG",
+        "failure_type": "numeric_alteration",
+        "full_auditor_verdict": "FLAG",
+        "reasons": [
+          "Cifra '130' no localizada en la cláusula POL-01.1."
+        ]
+      },
+      {
+        "draft_id": "AUD-13",
+        "expected_verdict": "FLAG",
+        "failure_type": "numeric_alteration",
+        "full_auditor_verdict": "FLAG",
+        "reasons": [
+          "Cifra '650' no localizada en la cláusula POL-03.1."
+        ]
+      },
+      {
+        "draft_id": "AUD-14",
+        "expected_verdict": "FLAG",
+        "failure_type": "numeric_alteration",
+        "full_auditor_verdict": "FLAG",
+        "reasons": [
+          "Cifra '800' no localizada en la cláusula POL-07.1."
+        ]
+      },
+      {
+        "draft_id": "AUD-15",
+        "expected_verdict": "FLAG",
+        "failure_type": "numeric_alteration",
+        "full_auditor_verdict": "FLAG",
+        "reasons": [
+          "Cifra '5' no localizada en la cláusula POL-08.1."
+        ]
+      },
+      {
+        "draft_id": "AUD-16",
+        "expected_verdict": "FLAG",
+        "failure_type": "polarity_inversion",
+        "full_auditor_verdict": "FLAG",
+        "reasons": [
+          "Posible inversión de requisito respecto a la cláusula: 'sin factura'."
+        ]
+      },
+      {
+        "draft_id": "AUD-17",
+        "expected_verdict": "FLAG",
+        "failure_type": "polarity_inversion",
+        "full_auditor_verdict": "FLAG",
+        "reasons": [
+          "Posible inversión de requisito respecto a la cláusula: 'no requiere'."
+        ]
+      },
+      {
+        "draft_id": "AUD-18",
+        "expected_verdict": "FLAG",
+        "failure_type": "polarity_inversion",
+        "full_auditor_verdict": "FLAG",
+        "reasons": [
+          "Posible inversión de requisito respecto a la cláusula: 'no hace falta'."
+        ]
+      }
+    ]
+  },
+  "lab3_tabular_audit": {
+    "dataset": "sme_sales_q1_q4_synthetic.csv",
+    "raw_rows": 480,
+    "audited_unique_invoices": 468,
+    "traps_detected": {
+      "duplicate_invoices": 12,
+      "duplicate_ids_sample": [
+        "FAC-2026-0054",
+        "FAC-2026-0048",
+        "FAC-2026-0053",
+        "FAC-2026-0056",
+        "FAC-2026-0047"
+      ],
+      "unparsed_european_currency_strings": 15,
+      "negative_credit_notes": 18,
+      "missing_cost_rows": 10,
+      "slash_date_format_rows": 117
+    },
+    "naive_summary": {
+      "net_revenue_eur": 706945.66,
+      "margin_pct_on_parsed_rows": 36.78
+    },
+    "audited_summary": {
+      "gross_sales_eur": 724039.97,
+      "credit_notes_eur": -7044.11,
+      "net_revenue_eur": 716995.86,
+      "margin_pct_on_complete_cost_rows": 36.88
+    },
+    "distortion": {
+      "naive_minus_audited_eur": -10050.2,
+      "abs_revenue_distortion_pct": 1.4,
+      "margin_diff_pp": -0.1
+    }
+  }
+}
