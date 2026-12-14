@@ -5,6 +5,18 @@
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](pyproject.toml)
 [![Ruta B Offline](https://img.shields.io/badge/Aula-Ruta%20B%20100%25%20CPU%20Offline-green.svg)](docs/guia_docente_taller_6h.md)
 
+## [¿Firmarías este cierre? · Guía de coordinación](docs/coordinacion.md)
+
+**Alejandro Montejo de Luna** · [Mesa interactiva sin conexión](docs/index.html) · [Datos del ejercicio](data/sme_sales_q1_q4_synthetic.csv) · [Pruebas](tests/test_cierre.py)
+
+Dos grupos pueden practicar con Claude o con borradores en papel y entregar las mismas evidencias. La nueva [guía](docs/coordinacion.md) reparte los relevos docentes, dedica **235 de 360 minutos** a práctica guiada e incluye una instrucción lista para usar, soluciones, acta y recuperación. Descarga el archivo HTML y ábrelo en el navegador para ensayar el cierre.
+
+1. Decide qué hacer con una minuta interna y comprueba una respuesta que conserva los 115 € de hotel pero invierte el requisito de factura.
+2. En el informe de 480 filas sintéticas, activa cada control por separado. Recuperar **26.290,08 €** y quitar **16.239,88 €** de repeticiones explica el ajuste neto de **+10.050,20 €**. La mesa identifica las filas que justifican cada importe.
+3. Defiende qué queda pendiente. Hay **16.989,77 € de ingresos** asociados a diez facturas sin coste informado. Esos ingresos no permiten deducir el coste que falta. No se puede confirmar el margen total.
+
+La conciliación se reproduce con `python scripts/cierre.py` usando solo la biblioteca estándar. Los escenarios no miden el rendimiento de Claude ni el impacto de la formación en empresas.
+
 Kit completo para impartir y evaluar un **taller de 6 horas (3 bloques × 2 h) de IA aplicada a empresas y escuelas de negocios**, diseñado con **Ruta B obligatoria ante bloqueos de TI** (ejecución determinista offline en cualquier equipo sin privilegios de administrador ni GPU) y validado con pruebas automáticas.
 
 ![Resumen de los 3 controles del taller de IA aplicada a empresas](assets/business_ai_workshop_overview.png)
